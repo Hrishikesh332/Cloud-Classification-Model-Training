@@ -1,0 +1,14 @@
+idea,change,photos,low95,high95
+No class balancing,-2.11,1381,-3.53,-0.97
+Exposure fix,-1.12,1105,-2.19,-0.29
+Extra channels,-0.57,1381,-1.79,0.58
+Zenith view,-0.47,1381,-1.56,0.51
+Soft labels,-0.25,1381,-0.82,0.24
+Sky colour,-0.12,1381,-1.39,1.24
+CLAHE contrast,-0.06,1381,-1.28,1.12
+Second seed,-0.05,1381,-0.86,0.8
+Flatten light,0.02,1381,-1.01,0.98
+Fisheye views,0.12,1381,-1.21,1.77
+Detail boost,0.13,1381,-0.69,0.93
+704 px input,0.46,1381,-0.9,1.93
+Self-training,0.94,1381,0.02,1.99

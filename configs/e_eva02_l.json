@@ -1,0 +1,28 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "wd": 0.05,
+ "drop": 0.3,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "name": "e_eva02_l",
+ "kind": "vit",
+ "model": "eva02_large_patch14_448.mim_m38m_ft_in22k_in1k",
+ "res": 448,
+ "lr": 4e-05,
+ "head_lr": 0.0005,
+ "layer_decay": 0.8,
+ "drop_path": 0.2,
+ "epochs": 12,
+ "head_epochs": 1,
+ "prep": {
+  "clip": 2.0,
+  "tiles": 8,
+  "rim": 0.985,
+  "p_clahe": 0.5,
+  "tta": 0.5,
+  "gamma": 0.2,
+  "sat": 0.15
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "wd": 0.02,
+ "drop": 0.4,
+ "name": "h2_effm",
+ "kind": "conv",
+ "model": "tf_efficientnetv2_m.in21k_ft_in1k",
+ "res": 480,
+ "lr": 0.0001,
+ "head_lr": 0.0005,
+ "layer_decay": 0.9,
+ "drop_path": 0.2,
+ "epochs": 20,
+ "head_epochs": 2,
+ "freeze_bn": true,
+ "pl_w": 1.0,
+ "push_repo": "Hrishikesh332/skyclass-exp-h"
+}

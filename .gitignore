@@ -1,0 +1,101 @@
+# Publish only what is listed below
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/configs/
+!/data/
+!/docs/
+!/experiments/
+!/explainability/
+!/results/
+!/src/
+
+# Source code
+/src/*
+!/src/train.py
+!/src/preprocess.py
+!/src/readme_assets.py
+!/src/figures.py
+
+# Data
+/data/*
+!/data/folds.csv
+!/data/sample_submission.csv
+
+# Figures
+/docs/*
+!/docs/figures/
+/docs/figures/vector/
+
+# Experiments
+/experiments/*/*
+!/experiments/*/configs/
+!/experiments/*/train_*.py
+!/experiments/g_preprocessing/methods.py
+!/experiments/h_self_training/make_teacher.py
+!/experiments/local_gpu/train.py
+!/experiments/local_gpu/frozen.py
+!/experiments/local_gpu/baseline.py
+!/experiments/local_gpu/prep.py
+!/experiments/local_gpu/folds.csv
+
+# Explainability
+/explainability/*
+!/explainability/core.py
+!/explainability/evaluate.py
+!/explainability/masks.py
+
+# Results
+/results/*
+!/results/predictions.npz
+!/results/baseline_resnet50_oof.npy
+!/results/tables/
+/results/tables/blend.json
+/results/tables/pairwise_tests.csv
+/results/tables/per_class.csv
+!/results/training_curves/
+/results/training_curves/*
+!/results/training_curves/history_all_runs.csv
+
+# Markdown other than the README
+*.md
+!/README.md
+
+# Weights, archives and media
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.mov
+*.gif
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*.json
+*secret*.json
+*token*.txt
+.netrc
+
+# Caches and system files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~

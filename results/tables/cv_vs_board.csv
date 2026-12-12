@@ -1,0 +1,8 @@
+model,cv_f1,leaderboard_f1
+HEAL-Swin-T,90.38,92.23
+ConvNeXt-L,89.59,92.37
+EVA-02 ViT-L,92.46,93.49
+DINOv3 ViT-L,91.06,93.89
+EffNetV2-L,90.79,94.88
+EffNetV2-M x2,92.86,95.72
+EffNetV2-M,90.54,96.13

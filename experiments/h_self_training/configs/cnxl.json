@@ -1,0 +1,23 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "pl_val": false,
+ "pl_hidden": false,
+ "wd": 0.05,
+ "drop": 0.3,
+ "name": "h0_cnxl",
+ "kind": "conv",
+ "model": "convnext_large.dinov3_lvd1689m",
+ "res": 512,
+ "gem": true,
+ "lr": 5e-05,
+ "head_lr": 0.0005,
+ "layer_decay": 0.8,
+ "drop_path": 0.3,
+ "epochs": 15,
+ "head_epochs": 2,
+ "push_repo": "Hrishikesh332/skyclass-exp-h"
+}

@@ -1,0 +1,34 @@
+run,f1,folds,minutes,gpu
+ConvNeXt-L seed 1,91.85,3,6.4,L40S
+DINOv3 full fine-tune,92.52,1,2.5,H200
+DINOv3 full fine-tune r2,93.51,2,3.0,H200
+EffM no balancing,90.4,5,3.4,L40S
+DINOv3 ConvNeXt-L,90.67,4,2.4,H200
+HEAL-Swin-T,90.88,5,5.9,A100
+ConvNeXt-L,91.4,5,5.1,A100
+Flat Swin-T,91.52,5,3.2,A100
+EVA-02 raw,91.86,5,8.7,A100
+DINOv3 ViT-L seed 1,91.91,5,2.9,H200
+EffM extra channels v2,91.93,5,3.5,L40S
+EffM exposure fix,91.97,4,2.6,H200
+EffM zenith view,92.04,5,2.5,H200
+EffNetV2-L,92.1,5,6.6,A100
+DINOv3 ViT-L 768 px,92.23,5,6.9,H200
+EffM soft labels,92.25,5,3.3,L40S
+EffM sky colour,92.38,5,2.4,RTX PRO 6000
+DINOv3 ViT-L,92.38,5,6.0,A100
+Swin-B seed 2,92.42,5,,H200
+EffM CLAHE,92.45,5,2.4,RTX PRO 6000
+EVA-02 + CLAHE,92.46,5,8.7,A100
+EffNetV2-M seed 1,92.46,5,3.4,L40S
+EffNetV2-M,92.51,5,4.3,A100
+EffM flat light,92.52,5,2.6,H200
+EffM fisheye views,92.63,5,7.4,H200
+EffM detail boost,92.64,5,2.6,H200
+DINOv3 ViT-H+,92.76,5,5.6,H200
+DINOv3 self-trained,92.89,5,4.2,H200
+EffM 704 px,92.97,5,7.2,L40S
+DINOv3 ViT-L seed 2,92.99,5,2.9,H200
+Swin-B seed 1,93.05,5,,H200
+Swin-B,93.23,5,,L40S
+EffM self-trained,93.45,5,3.6,H200

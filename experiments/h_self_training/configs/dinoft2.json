@@ -1,0 +1,22 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "push_repo": "Hrishikesh332/skyclass-exp-h",
+ "pl_val": false,
+ "pl_hidden": false,
+ "wd": 0.05,
+ "drop": 0.3,
+ "name": "h4_dinoft",
+ "kind": "vit",
+ "model": "vit_large_patch16_dinov3.lvd1689m",
+ "res": 448,
+ "lr": 0.0001,
+ "head_lr": 0.0005,
+ "layer_decay": 0.85,
+ "drop_path": 0.2,
+ "epochs": 15,
+ "head_epochs": 1
+}

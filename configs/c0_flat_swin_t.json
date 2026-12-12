@@ -1,0 +1,19 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "wd": 0.05,
+ "drop": 0.3,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "name": "c0_flat_swin_t",
+ "kind": "swin",
+ "model": "swinv2_tiny_window8_256.ms_in1k",
+ "res": 512,
+ "lr": 5e-05,
+ "head_lr": 0.0005,
+ "layer_decay": 0.9,
+ "drop_path": 0.1,
+ "epochs": 20,
+ "head_epochs": 1
+}

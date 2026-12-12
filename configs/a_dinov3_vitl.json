@@ -1,0 +1,17 @@
+{
+ "mixup": 0.2,
+ "smooth": 0.1,
+ "tau": 1.0,
+ "wd": 0.05,
+ "drop": 0.3,
+ "batch": 16,
+ "repo": "Hrishikesh332/skyclass-cloud-classification",
+ "name": "a_dinov3_vitl",
+ "kind": "vit",
+ "model": "vit_large_patch16_dinov3.lvd1689m",
+ "res": 512,
+ "lora": 16,
+ "lr": 0.0002,
+ "head_lr": 0.001,
+ "epochs": 12
+}
